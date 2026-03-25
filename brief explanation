@@ -1,0 +1,27 @@
+EXPLANATION OF THIS PROJECTS
+
+
+1. Coin toss & dice simulation
+
+Random experiments are repeated many times using loops. The experimental probability is calculated as:
+Number of favorable outcomes / Total trials.
+
+2. At least one 6
+
+Each trial simulates 10 die rolls. If any roll gives 6, it is counted as success. Probability is estimated using repeated simulations.
+
+3. Conditional probability & Bayes
+
+The experiment tracks outcomes where the previous ball was blue and checks how often the next ball is red. This estimates conditional probability using simulation.
+
+4. Discrete random variable
+
+A random sample is generated based on given probabilities. Mean, variance, and standard deviation are computed using NumPy.
+
+5. Exponential distribution
+
+Random samples are generated using an exponential distribution. A histogram shows the shape, and the theoretical PDF is overlaid.
+
+6. Central Limit Theorem
+
+Even though the original data is uniform, the distribution of sample means approaches a normal distribution as sample size increases.
